@@ -160,8 +160,8 @@
     <PackageReference Update="Microsoft.Graphics.Win2D" Version="$(GraphicsWin2DVersion)" />
     <!-- Get latest WinRT.Runtime.dll from C#/WinRT -->
     <PackageReference Update="Microsoft.Windows.CsWinRT" Version="$(MicrosoftCsWinRTPackageVersion)" />
-    <PackageReference Update="Microsoft.Windows.CsWin32" Version="0.3.269" />
-    <PackageReference Update="Microsoft.Windows.SDK.BuildTools.MSIX" Version="1.7.260316102" />
+    <PackageReference Update="Microsoft.Windows.CsWin32" Version="0.3.372" />
+    <PackageReference Update="Microsoft.Windows.SDK.BuildTools.MSIX" Version="1.7.261119100" />
   </ItemGroup>
 
     <!--Per comment in Microsoft.Common.CurrentVersion.targets, the default GetCopyToPublishDirectoryItems 
